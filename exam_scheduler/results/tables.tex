@@ -1,0 +1,145 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Results on easy instances with 24 courses.}
+\label{tab:easy}
+\begin{tabular}{lrrrr}
+\hline
+Solver & Solved & Backtracks & Time (s) & Soft \\
+\hline
+plain & 8/8 & 0 & 0.003 & 91.1 \\
+degree & 8/8 & 0 & 0.004 & 50.5 \\
+mrv & 8/8 & 0 & 0.027 & 48.2 \\
+mrv\_degree & 8/8 & 0 & 0.026 & 36.9 \\
+lcv & 8/8 & 0 & 0.036 & 24.0 \\
+forward\_checking & 8/8 & 0 & 0.003 & 91.1 \\
+all\_heuristics & 8/8 & 0 & 0.014 & 17.9 \\
+all\_plus\_ac3 & 8/8 & 0 & 0.048 & 17.9 \\
+all\_plus\_soft & 8/8 & 0 & 0.023 & 8.4 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Results on medium instances with 24 courses.}
+\label{tab:medium}
+\begin{tabular}{lrrrr}
+\hline
+Solver & Solved & Backtracks & Time (s) & Soft \\
+\hline
+plain & 5/8 & 13869 & 1.877 & 104.6 \\
+degree & 7/8 & 5466 & 0.628 & 49.0 \\
+mrv & 6/8 & 1188 & 1.268 & 45.7 \\
+mrv\_degree & 7/8 & 604 & 0.647 & 39.3 \\
+lcv & 6/8 & 5870 & 1.275 & 29.3 \\
+forward\_checking & 5/8 & 18750 & 0.692 & 104.6 \\
+all\_heuristics & 7/8 & 6250 & 0.499 & 27.6 \\
+all\_plus\_ac3 & 7/8 & 6250 & 0.530 & 27.6 \\
+all\_plus\_soft & 7/8 & 6250 & 0.583 & 28.7 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Results on hard instances with 24 courses.}
+\label{tab:hard}
+\begin{tabular}{lrrrr}
+\hline
+Solver & Solved & Backtracks & Time (s) & Soft \\
+\hline
+plain & 4/8 & 20774 & 2.538 & 108.2 \\
+degree & 3/8 & 24564 & 3.126 & 69.0 \\
+mrv & 6/8 & 1944 & 1.267 & 44.3 \\
+mrv\_degree & 5/8 & 2107 & 1.890 & 33.2 \\
+lcv & 1/8 & 20446 & 4.379 & 20.0 \\
+forward\_checking & 4/8 & 25275 & 0.960 & 108.2 \\
+all\_heuristics & 7/8 & 6250 & 0.424 & 37.6 \\
+all\_plus\_ac3 & 7/8 & 6250 & 0.454 & 37.6 \\
+all\_plus\_soft & 7/8 & 6250 & 0.493 & 35.9 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Results on medium instances with 30 courses.}
+\label{tab:size30}
+\begin{tabular}{lrrrr}
+\hline
+Solver & Solved & Backtracks & Time (s) & Soft \\
+\hline
+plain & 0/5 & 27650 & 5.000 & - \\
+degree & 3/5 & 13523 & 2.003 & 34.0 \\
+mrv & 4/5 & 659 & 1.249 & 48.2 \\
+mrv\_degree & 3/5 & 1327 & 2.034 & 32.7 \\
+lcv & 0/5 & 9153 & 5.001 & - \\
+forward\_checking & 0/5 & 50000 & 2.074 & - \\
+all\_heuristics & 4/5 & 10000 & 0.845 & 30.0 \\
+all\_plus\_ac3 & 4/5 & 8679 & 1.093 & 30.0 \\
+all\_plus\_soft & 4/5 & 10000 & 0.966 & 13.2 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Solved runs out of 5 (mean time in seconds) for different numbers of courses, medium difficulty.}
+\label{tab:sizes}
+\begin{tabular}{lrrrr}
+\hline
+Solver & 20 courses & 24 courses & 28 courses & 30 courses \\
+\hline
+plain & 5 (0.00) & 3 (2.00) & 1 (4.00) & 0 (5.00) \\
+degree & 5 (0.00) & 4 (1.00) & 5 (0.27) & 3 (2.00) \\
+mrv & 5 (0.01) & 4 (1.02) & 4 (1.05) & 4 (1.25) \\
+mrv\_degree & 5 (0.01) & 4 (1.02) & 3 (2.04) & 3 (2.03) \\
+lcv & 5 (0.02) & 3 (2.02) & 1 (4.01) & 0 (5.00) \\
+forward\_checking & 5 (0.00) & 3 (0.78) & 1 (1.44) & 0 (2.07) \\
+all\_heuristics & 5 (0.01) & 5 (0.01) & 4 (0.55) & 4 (0.85) \\
+all\_plus\_ac3 & 5 (0.03) & 5 (0.05) & 4 (0.61) & 4 (1.09) \\
+all\_plus\_soft & 5 (0.01) & 5 (0.02) & 4 (0.66) & 4 (0.97) \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{AC-3 with 3 fixed exams on medium instances (24 courses).}
+\label{tab:ac3}
+\begin{tabular}{lrrrr}
+\hline
+Solver & Solved & Backtracks & Time (s) & Removed \\
+\hline
+all\_heuristics & 5/7 & 14286 & 1.082 & 0 \\
+all\_plus\_ac3 & 5/7 & 14286 & 1.143 & 164 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Backtracks on every hard instance (24 courses). A star means the limit of 50000 backtracks or 5 s was reached.}
+\label{tab:instances}
+\begin{tabular}{lrrrr}
+\hline
+Seed & plain & mrv & mrv\_degree & all\_heuristics \\
+\hline
+1 & 0 & 0 & 0 & 0 \\
+2 & 0 & 0 & 0 & 0 \\
+3 & 42208* & 9063* & 4818* & 0 \\
+4 & 38627* & 0 & 4585* & 0 \\
+5 & 41553* & 0 & 0 & 0 \\
+6 & 41607* & 6493* & 7456* & 0 \\
+7 & 0 & 0 & 0 & 50000* \\
+8 & 2199 & 0 & 0 & 0 \\
+\hline
+\end{tabular}
+\end{table}

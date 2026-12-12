@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+output/
+*.aux
+*.log
+*.out
+*.bbl
+*.blg

@@ -1,0 +1,25 @@
+course_id,course_name,cohort,teacher_id
+C01,Programming Fundamentals,1,T04
+C02,Calculus,1,T02
+C03,Applied Physics,1,T07
+C04,Islamic Studies,1,T05
+C05,English Composition,1,T09
+C06,Discrete Mathematics,1,T02
+C07,Object Oriented Programming,2,T05
+C08,Linear Algebra,2,T02
+C09,Digital Logic Design,2,T03
+C10,Pakistan Studies,2,T06
+C11,Probability Theory,2,T06
+C12,Communication Skills,2,T08
+C13,Data Structures,3,T03
+C14,Computer Organization,3,T05
+C15,Database Systems,3,T09
+C16,Differential Equations,3,T01
+C17,Software Engineering,3,T01
+C18,Engineering Economics,3,T07
+C19,Design and Analysis of Algorithms,4,T03
+C20,Operating Systems,4,T01
+C21,Computer Networks,4,T06
+C22,Theory of Automata,4,T04
+C23,Artificial Intelligence,4,T08
+C24,Web Engineering,4,T04
